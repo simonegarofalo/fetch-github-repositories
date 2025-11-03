@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fetch GitHub Repositories</title>
+  </head>
+  <style>
+    body {
+      margin: 0;
+      padding: 1rem;
+      color: #999999;
+      background-color: #262c36;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    .card {
+      display: flex;
+      flex-direction: column;
+      padding: 1rem;
+      margin-bottom: 1rem;
+      border-bottom: 0.01rem solid #999999;
+    }
+    .name-wrapper {
+      display: flex;
+      gap: 0.5rem;
+      font-size: 1.4rem;
+      align-items: center;
+      margin-bottom: 1rem;
+      color: #1f6feb;
+    }
+    .name-wrapper a:hover {
+      text-decoration: underline;
+    }
+    .language-wrapper {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding-left: 0.2rem;
+    }
+    .language-icon {
+      height: 12px;
+      width: 12px;
+      border-radius: 100%;
+    }
+    a {
+      text-decoration: none;
+      color: unset;
+    }
+    .repository-icon {
+      width: 20px;
+    }
+  </style>
+  <body>
+    <div id="project-list"></div>
+  </body>
+  <script src="./index.js"></script>
+</html>
